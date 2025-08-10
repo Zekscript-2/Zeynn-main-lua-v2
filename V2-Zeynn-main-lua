@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ZuriOnTop/Lua-Randomizer/refs/heads/main/Lua"))()
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/XIIth7mVTu7NzJ8n/raw", true))()
